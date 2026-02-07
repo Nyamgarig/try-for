@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Why I Love You ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="startHearts()">
+
+    <main class="container glass">
+
+        <!-- TITLE -->
+        <section class="section-title">
+            <h1 class="typewriter">Why I Love You 💘</h1>
+        </section>
+
+        <!-- LOVE METER -->
+        <section class="section-meter">
+            <div class="love-meter">
+                <div id="loveFill"></div>
+            </div>
+            <p class="meter-text">My love for you is loading…</p>
+        </section>
+
+        <!-- REASONS -->
+        <section class="reasons-grid">
+            <div class="reason" onclick="openMemory('Your smile lights up my darkest days ✨')">
+                🌸 Your smile
+            </div>
+            <div class="reason" onclick="openMemory('Your kindness makes the world softer 💖')">
+                🌸 Your kindness
+            </div>
+            <div class="reason" onclick="openMemory('You care in ways no one else does 🤍')">
+                🌸 The way you care
+            </div>
+            <div class="reason" onclick="openMemory('You are perfectly YOU, and that’s everything ❤️')">
+                🌸 The way you are YOU
+            </div>
+        </section>
+
+        <!-- FINAL LINE -->
+        <section class="section-final">
+            <p class="final-line">And a million reasons more… 💞</p>
+        </section>
+
+        <!-- ACTIONS -->
+        <section class="section-actions">
+            <button onclick="boostLove()">Feel the love ❤️</button>
+            <a href="valentine.html" class="button glow">One last question 💍</a>
+        </section>
+
+        <!-- MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+<button class="night-btn" onclick="toggleNight()">🌙</button>
+    </main>
+
+    <!-- MODAL -->
+    <div id="memoryModal" class="modal hidden">
+        <div class="modal-content">
+            <p id="memoryText"></p>
+            <button onclick="closeMemory()">Close 💗</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
